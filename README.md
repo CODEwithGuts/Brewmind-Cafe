@@ -69,8 +69,8 @@ flowchart TD
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/arslaanalam700-web/Brewmind_cafe.git
-cd Brewmind_cafe
+git clone https://github.com/CODEwithGuts/Brewmind-Cafe.git
+cd Brewmind-Cafe
 ```
 
 ### 2. Set Up Virtual Environment
@@ -150,7 +150,7 @@ BrewMind Café/
 ### Deploying to Streamlit Community Cloud (Free)
 1. Fork or push this repository to GitHub.
 2. Visit [share.streamlit.io](https://share.streamlit.io) and connect your GitHub account.
-3. Select your repository: `arslaanalam700-web/Brewmind_cafe`.
+3. Select your repository: `CODEwithGuts/Brewmind-Cafe`.
 4. Set **Main file path** to: `app/streamlit_app.py`.
 5. Under **Advanced Settings → Secrets**, add:
    ```toml
@@ -158,6 +158,14 @@ BrewMind Café/
    DEFAULT_MODEL = "gemini-3.5-flash"
    ```
 6. Click **Deploy!**
+
+---
+
+## 👤 Author
+
+**Sameer Ali Khan**
+- GitHub: [@CODEwithGuts](https://github.com/CODEwithGuts)
+- Repository: [CODEwithGuts/Brewmind-Cafe](https://github.com/CODEwithGuts/Brewmind-Cafe)
 
 ---
 
